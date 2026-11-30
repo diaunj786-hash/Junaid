@@ -1,0 +1,11 @@
+{
+  "name": "PTCL KnockTrace: Field Sales Tracking, Visit Verification, Forms and Diary",
+  "description": "Enterprise field sales tracking, GPS breadcrumb monitoring, camera-only visit verification with dHash photo fingerprinting, verification forms and digital customer diary for PTCL door-to-door sales teams.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
